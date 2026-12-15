@@ -3,6 +3,10 @@
 
 // === Window Rules ===
 window-rule {
+    max-width "100%"
+}
+
+window-rule {
     match app-id=r#"^org\.gnome\."#
     draw-border-with-background false
     geometry-corner-radius 12

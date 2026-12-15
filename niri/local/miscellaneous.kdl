@@ -2,7 +2,7 @@
 // https://niri-wm.github.io/niri/Configuration%3A-Miscellaneous.html
 
 // ===  Spawn-At-Startup  ===
-// spawn-at-startup "dms" "run"
+spawn-at-startup "dms" "run"
 spawn-at-startup "bash" "-c" "wl-paste --watch cliphist store &"
 spawn-at-startup "bash" "-c" "~/.config/niri/scripts/workspace-router.sh"
 
